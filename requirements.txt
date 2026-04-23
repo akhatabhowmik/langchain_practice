@@ -1,0 +1,46 @@
+#Langchain Core
+langchain
+langchain_core
+langchain_community
+langchain-experimental
+
+#OpenAI Integration
+openai
+langchain-openai
+
+#Anthropic Integration
+langchain-anthropic
+
+#Google Gemini PaLM Integration
+langchain-google-genai
+google-generativeai
+
+#Groq Integration
+langchain-groq
+
+#Mistral Integration
+langchain-mistralai
+
+#HuggingFace Integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+#Environment Variables Management
+python-dotenv
+
+#Machine Learning
+numpy
+scikit-learn
+torch
+torchvision
+
+#UI
+streamlit
+
+#tavily
+langchain-tavily
+
+#text splitter
+langchain-text-splitters
+pypdf
